@@ -519,8 +519,8 @@ function main() i32 {
 }
 manifest {
   libraries: [
-    "stdlib.moon",
-    "${namo-robotics/sun_gobject}/lib/sun_capture.moon"
+    "sun/stdlib",
+    "namo-robotics/sun_gobject/sun_capture"
   ],
   source_files: [
     "../src/results.sun",

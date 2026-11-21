@@ -10,8 +10,8 @@ manifest {
     "recording.sun"
   ]
   libraries: [
-    "stdlib.moon",
-    "${namo-robotics/sun_ui}/lib/sun_ui.moon"
+    "sun/stdlib",
+    "namo-robotics/sun_ui/sun_ui"
   ]
   source_files: [
     "../src/results.sun",
