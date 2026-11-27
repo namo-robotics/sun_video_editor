@@ -340,12 +340,8 @@ function main(argc: i32, argv: raw_ptr<raw_ptr<i8>>) i32 throws {
   sun_video_editor.run(automated, initial, screencast.helper_path(args[0]));
   return 0;
 }
+
 manifest {
-  libraries: [
-    "sun/stdlib",
-    "namo-robotics/sun_ui/sun_ui",
-    "namo-robotics/sun_ui/sun_ui_gtk"
-  ]
   source_files: [
     "results.sun",
     "capture.sun",
@@ -357,5 +353,10 @@ manifest {
     "$SUN_BUILD/generated/sun_video_editor.view.sun",
     "../tests/fixtures.sun",
     "../tests/acceptance.sun"
+  ]
+  libraries: [
+    "sun/stdlib",
+    "namo-robotics/sun_ui/sun_ui",
+    "namo-robotics/sun_ui/sun_ui_gtk"
   ]
 }

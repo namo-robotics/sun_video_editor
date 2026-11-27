@@ -1,4 +1,5 @@
 {
+  "package_id": "namo-robotics/sun_video_editor",
   "root": true,
   "entrypoints": [
     {
@@ -6,15 +7,15 @@
       "path": "src/main.sun",
       "type": "binary",
       "export": true,
+      "build": [
+        "scripts/generate_view.sh",
+        "scripts/build_editor.sh"
+      ],
       "resources": [
         {
           "path": "packaging/icons",
           "destination": "sun_video_editor_capture.icons"
         }
-      ],
-      "build": [
-        "scripts/generate_view.sh",
-        "scripts/build_editor.sh"
       ]
     },
     {
@@ -44,9 +45,6 @@
     },
     {
       "name": "sun_video_editor_capture",
-      "path": "src/tools/capture.sun",
-      "type": "binary",
-      "export": true,
       "enabled": {
         "default": false,
         "target": {
@@ -54,15 +52,15 @@
           "x86_64-linux-musl": true
         }
       },
+      "path": "src/tools/capture.sun",
+      "type": "binary",
+      "export": true,
       "build": [
         "scripts/build_capture.sh"
       ]
     },
     {
       "name": "capture_tests",
-      "path": "tests/capture_backend.sun",
-      "type": "binary",
-      "export": false,
       "enabled": {
         "default": false,
         "target": {
@@ -70,27 +68,29 @@
           "x86_64-linux-musl": true
         }
       },
+      "path": "tests/capture_backend.sun",
+      "type": "binary",
+      "export": false,
       "build": [
         "scripts/build_capture.sh"
       ]
     },
     {
       "name": "sun_video_editor_capture",
-      "path": "src/tools/capture_macos.sun",
-      "type": "binary",
-      "export": true,
       "enabled": {
         "default": false,
         "target": {
           "arm64-apple-darwin": true
         }
       },
+      "path": "src/tools/capture_macos.sun",
+      "type": "binary",
+      "export": true,
       "build": [
         "scripts/build_capture_macos.sh"
       ]
     }
   ],
-  "package_id": "namo-robotics/sun_video_editor",
   "dependencies": [
     {
       "type": "system",
@@ -100,10 +100,14 @@
       },
       "target": {
         "linux": {
-          "apt": ["librsvg2-dev"]
+          "apt": [
+            "librsvg2-dev"
+          ]
         },
         "macos": {
-          "brew": ["librsvg"]
+          "brew": [
+            "librsvg"
+          ]
         }
       }
     },

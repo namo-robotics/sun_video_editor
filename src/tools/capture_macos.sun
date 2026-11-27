@@ -538,14 +538,15 @@ function main(argc: i32, argv: raw_ptr<raw_ptr<i8>>) i32 throws {
     return 1;
   }
 }
+
 manifest {
-  libraries: [
-    "sun/stdlib",
-    "namo-robotics/sun_apple/sun_apple"
-  ]
   source_files: [
     "../results.sun",
     "../process.sun",
     "recording.sun"
+  ]
+  libraries: [
+    "sun/stdlib",
+    "namo-robotics/sun_apple/sun_apple"
   ]
 }

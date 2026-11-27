@@ -4,13 +4,13 @@ function main() i32 {
 }
 
 manifest {
-  libraries: [
-    "sun/stdlib"
-  ]
   source_files: [
     "../src/results.sun"
   ]
   test_files: [
     "results.sun"
+  ]
+  libraries: [
+    "sun/stdlib"
   ]
 }

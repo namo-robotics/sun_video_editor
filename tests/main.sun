@@ -2,17 +2,8 @@
 function main() i32 {
   return 0;
 }
+
 manifest {
-  test_files: [
-    "results.sun",
-    "media.sun",
-    "view.sun",
-    "recording.sun"
-  ]
-  libraries: [
-    "sun/stdlib",
-    "namo-robotics/sun_ui/sun_ui"
-  ]
   source_files: [
     "../src/results.sun",
     "../src/capture.sun",
@@ -24,5 +15,15 @@ manifest {
     "../src/media.sun",
     "../src/job.sun",
     "fixtures.sun"
+  ]
+  test_files: [
+    "results.sun",
+    "media.sun",
+    "view.sun",
+    "recording.sun"
+  ]
+  libraries: [
+    "sun/stdlib",
+    "namo-robotics/sun_ui/sun_ui"
   ]
 }

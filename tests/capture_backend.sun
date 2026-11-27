@@ -517,15 +517,16 @@ module capture_tests {
 function main() i32 {
   return 0;
 }
+
 manifest {
-  libraries: [
-    "sun/stdlib",
-    "namo-robotics/sun_gobject/sun_capture"
-  ],
   source_files: [
     "../src/results.sun",
     "../src/tools/capture_backend.sun",
     "../src/tools/recording.sun",
     "../src/process.sun"
   ]
+  libraries: [
+    "sun/stdlib",
+    "namo-robotics/sun_gobject/sun_capture"
+  ],
 }
